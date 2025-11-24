@@ -1,11 +1,11 @@
 # ArisInfra-Solution-Code
-# Project Name: [Insert Problem Title]
+# Project Name:
 
 ## 1. Overview
 [Brief description of what this code solves.]
 
 ## 2. Approach
-[Explain the logic. Example: "I used a hash map to store frequencies to achieve O(n) lookup time..."]
+[Explain the logic]
 
 ## 3. How to Run (Mac/Linux)
 1. Open a terminal.
@@ -16,7 +16,7 @@
    $ g++ solution.cpp -o output && ./output
 
 ## 4. Prerequisites / Dependencies
-- Language: [e.g., Python 3.9+]
+- Language:Python 3.9+
 - Libraries: [e.g., standard libraries only, or list external ones like numpy]
 
 ## 5. Time & Space Complexity Analysis
